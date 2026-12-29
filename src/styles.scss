@@ -1,51 +1,66 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 html {
-  background-color: #262d56;
-  overflow: hidden;
+  min-height: 100%;
+  background-color: #120822;
+  color-scheme: dark;
+  scrollbar-gutter: stable;
 }
 
 body {
-  display: flex;
   margin: 0;
-  background-size: 220px;
+  min-height: 100dvh;
+  position: relative;
+  overflow-x: hidden;
+  color: #f6ecff;
+  font-family: "Segoe UI", "Open Sans", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background:
+    radial-gradient(1100px 620px at 14% 8%, rgba(232, 121, 249, 0.3), transparent 62%),
+    radial-gradient(900px 540px at 88% 18%, rgba(168, 85, 247, 0.28), transparent 60%),
+    radial-gradient(760px 520px at 50% 96%, rgba(244, 114, 182, 0.2), transparent 65%),
+    linear-gradient(160deg, #16092b 0%, #241042 46%, #0f061d 100%);
+  background-attachment: fixed;
 
-  &.img-1 {
-    background-image: url("assets/images/rock.gif");
+  &::before,
+  &::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    width: 50vw;
+    z-index: 0;
+    pointer-events: none;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.28;
+    filter: saturate(1.08) contrast(1.04);
   }
 
-  &.img-2 {
-    background-image: url("assets/images/tom.gif");
+  &::before {
+    left: 0;
   }
 
-  &.img-3 {
-    background-image: url("assets/images/distress.gif");
+  &::after {
+    right: 0;
   }
 
-  &.img-4 {
-    background-image: url("assets/images/hell.gif");
-  }
-
-  &.img-5 {
+  &.img-1::before,
+  &.img-1::after {
     background-image: url("assets/images/hackerman.gif");
   }
 
-  &.img-6 {
-    background-image: url("assets/images/jug.gif");
+  &.img-2::before,
+  &.img-2::after {
+    background-image: url("assets/images/rock.gif");
   }
+}
 
-  &.img-7 {
-    background-image: url("assets/images/white.gif");
-  }
-
-  &.img-8 {
-    background-image: url("assets/images/jotaro.gif");
-  }
-
-  &.img-9 {
-    background-image: url("assets/images/hmm.gif");
-  }
-
-  * {
-    color: #d4ebff;
-    font-family: "Open Sans", sans-serif;
-  }
+a {
+  color: #f3a6ff;
 }

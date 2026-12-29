@@ -1,3 +1,141 @@
 <div [class.active]="backgroundService.showOverlay$ | async" class="background-overlay"></div>
 
-<router-outlet></router-outlet>
+<main class="page-wrapper">
+  <div class="aero-shell">
+    <header class="hero-bar">
+      <div class="hero-top">
+        <div class="brand">
+          <a class="header-link" routerLink="/sobre">
+            <h1 class="header">VINI CHAB</h1>
+          </a>
+          <p class="subheader">{{ i18n.t().subheader }}</p>
+        </div>
+
+        <div class="hero-actions">
+          <button
+            type="button"
+            (click)="i18n.toggleLang()"
+            class="aero-btn lang-toggle"
+            [attr.aria-label]="i18n.lang() === 'pt' ? 'Switch to English' : 'Mudar para Português'"
+          >
+            {{ i18n.lang() === 'pt' ? 'EN' : 'PT' }}
+          </button>
+
+          <button
+            type="button"
+            (click)="toggleBackgroundOverlay()"
+            class="aero-btn background-mute"
+            [class.is-muted]="backgroundService.showOverlay$ | async"
+          >
+            <span class="status-dot"></span>
+            @if (backgroundService.showOverlay$ | async) {
+              <span>{{ i18n.t().showBg }}</span>
+            } @else {
+              <span>{{ i18n.t().cleanBg }}</span>
+            }
+          </button>
+        </div>
+      </div>
+
+      <nav class="social-media" aria-label="Social links">
+        <a class="social-chip" href="https://github.com/vinichab" target="_blank" rel="noopener" title="GitHub">
+          <img src="assets/icons/github.svg" alt="GitHub" />
+        </a>
+        <a class="social-chip" href="https://www.linkedin.com/in/vinicius-chab/" target="_blank" rel="noopener" title="LinkedIn">
+          <img src="assets/icons/linkedin.svg" alt="LinkedIn" />
+        </a>
+        <a class="social-chip" href="https://www.instagram.com/vinichab/" target="_blank" rel="noopener" title="Instagram">
+          <img src="assets/icons/instagram.svg" alt="Instagram" />
+        </a>
+        <a class="social-chip" href="https://www.twitch.tv/chabinicius" target="_blank" rel="noopener" title="Twitch">
+          <img src="assets/icons/twitch.svg" alt="Twitch" />
+        </a>
+        <a class="social-chip" href="mailto:chabvini@gmail.com" title="Email">
+          <img src="assets/icons/email.svg" alt="Email" />
+        </a>
+      </nav>
+    </header>
+
+    <div class="shell-workspace">
+      <nav class="side-nav" aria-label="Main navigation">
+        <a class="nav-item" routerLink="/sobre" routerLinkActive="active">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+          </svg>
+          <span>{{ i18n.t().navAbout }}</span>
+        </a>
+
+        <a class="nav-item" routerLink="/blog" routerLinkActive="active">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+          </svg>
+          <span>{{ i18n.t().navBlog }}</span>
+        </a>
+
+        <a class="nav-item" routerLink="/youtube" routerLinkActive="active">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="5" width="20" height="14" rx="4"/>
+            <polygon points="10,9 15,12 10,15" fill="currentColor" stroke="none"/>
+          </svg>
+          <span>{{ i18n.t().navYoutube }}</span>
+        </a>
+      </nav>
+
+      <div class="panel-body">
+        <router-outlet></router-outlet>
+      </div>
+    </div>
+  </div>
+</main>
+
+<nav class="bottom-nav" aria-label="Mobile navigation">
+  <a class="nav-item" routerLink="/sobre" routerLinkActive="active">
+    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="8" r="4"/>
+      <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+    </svg>
+    <span>{{ i18n.t().navAbout }}</span>
+  </a>
+
+  <a class="nav-item" routerLink="/blog" routerLinkActive="active">
+    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+      <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+    </svg>
+    <span>{{ i18n.t().navBlog }}</span>
+  </a>
+
+  <a class="nav-item" routerLink="/youtube" routerLinkActive="active">
+    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="2" y="5" width="20" height="14" rx="4"/>
+      <polygon points="10,9 15,12 10,15" fill="currentColor" stroke="none"/>
+    </svg>
+    <span>{{ i18n.t().navYoutube }}</span>
+  </a>
+</nav>
+
+@if (imageModalService.image(); as expanded) {
+  <div
+    class="image-modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    (click)="imageModalService.close()"
+  >
+    <button
+      type="button"
+      class="aero-btn image-modal-close"
+      [attr.aria-label]="i18n.t().closeImage"
+      (click)="imageModalService.close()"
+    >
+      ✕
+    </button>
+    <img
+      class="image-modal-content"
+      [src]="expanded.src"
+      [alt]="expanded.alt"
+      (click)="$event.stopPropagation()"
+    />
+  </div>
+}

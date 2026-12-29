@@ -1,0 +1,23 @@
+<section class="glass-section">
+  <h2 class="section-title">{{ i18n.t().youtubeTitle }}</h2>
+  <p class="section-subtitle">{{ i18n.t().youtubeSubtitle }}</p>
+
+  <div class="videos-list">
+    @for (idx of videoIndices; track idx) {
+      <div class="youtube-embed">
+        <div #playerHost class="player-host"></div>
+      </div>
+    }
+  </div>
+
+  <div class="playlist-footer">
+    <a
+      class="aero-btn"
+      href="https://www.youtube.com/playlist?list=PLPKRxV5X4VcUcx6ZfeUeyUIlTYvsmSYEm"
+      target="_blank"
+      rel="noopener"
+    >
+      {{ i18n.t().youtubeMore }}
+    </a>
+  </div>
+</section>

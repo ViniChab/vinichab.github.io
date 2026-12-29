@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1731116306991,
+  "timestamp": 1798564248913,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -13,10 +13,10 @@
       "urls": [
         "/favicon.ico",
         "/index.html",
-        "/main.af27b679fa65bafc.js",
-        "/polyfills.707c0d730616985b.js",
-        "/runtime.07dade5bd57a1aa9.js",
-        "/styles.b8a29f5edb6c6202.css"
+        "/main.8acb8149f7781b53.js",
+        "/polyfills.c4b805764fb03a5e.js",
+        "/runtime.d2ea2dd563c57ff6.js",
+        "/styles.fc403d398bf49662.css"
       ],
       "patterns": []
     },
@@ -81,16 +81,10 @@
         "/assets/images/trocajogo.png",
         "/assets/images/ultimate-cover.avif",
         "/assets/images/ultimate-gameplay.jpg",
+        "/assets/images/vini2.jpeg",
         "/assets/images/white.gif",
-        "/distress.51e0332c304129ae.gif",
         "/hackerman.d2039ff0a8a0394d.gif",
-        "/hell.5ec446dffa33f680.gif",
-        "/hmm.80cec2d68a6d560b.gif",
-        "/jotaro.3c170dbb2b6a927d.gif",
-        "/jug.cbdc893ec142295b.gif",
-        "/rock.0998b646a9835790.gif",
-        "/tom.7af4480fd934d802.gif",
-        "/white.86dbd8e0a450eaf7.gif"
+        "/rock.0998b646a9835790.gif"
       ],
       "patterns": []
     }
@@ -165,22 +159,16 @@
     "/assets/images/trocajogo.png": "e8087a5dc95b02243c7fdd47e6f2f6313fb7535c",
     "/assets/images/ultimate-cover.avif": "2d23d059223f7b6401d1396e712ff30eaa0758a2",
     "/assets/images/ultimate-gameplay.jpg": "069a98408419e0532adbb8d0cb2ae43504700b44",
+    "/assets/images/vini2.jpeg": "26b586dfc91d9b0ff33b6ed47460bdb6185d0c6c",
     "/assets/images/white.gif": "8c653eef2ea88aceb9085ecab6636c1c604b079c",
-    "/distress.51e0332c304129ae.gif": "49e7725f6442799adef1c1911fa1eb4f102be993",
     "/favicon.ico": "ddf3eaae7f0b47c7fc757c055981f49daf4b668c",
     "/hackerman.d2039ff0a8a0394d.gif": "d43fc523cc2a598f5922e88c53e326c8504941d8",
-    "/hell.5ec446dffa33f680.gif": "6d53fe4b0b961caf7a8f54131622deaf2f25e341",
-    "/hmm.80cec2d68a6d560b.gif": "dccafaa76b36d87542917163d1174f4554c0cc62",
-    "/index.html": "1160abe178c21fbfdb23434cf20c54553ff35f73",
-    "/jotaro.3c170dbb2b6a927d.gif": "6c5672b79bed55db4bed4aa43a2fb261c0465090",
-    "/jug.cbdc893ec142295b.gif": "d0086599a0d84f5a8651c1614c6331cc5360c62a",
-    "/main.af27b679fa65bafc.js": "240ea6a5b3879f84ec71050a2d9643976b8d9055",
-    "/polyfills.707c0d730616985b.js": "824c0f544c4009ea84d955b9d3e9ee97c36fa690",
+    "/index.html": "22d3cd9dceae7d2ea2e82507b3882ebaab4f27d0",
+    "/main.8acb8149f7781b53.js": "cabd05dc1fa5985e53360a14ca3b91a65f30b377",
+    "/polyfills.c4b805764fb03a5e.js": "1339cbedace609f877e839e0f6ec3e9702d38d3c",
     "/rock.0998b646a9835790.gif": "d055f3763ce5b19da74755d34e47ac55fff73a95",
-    "/runtime.07dade5bd57a1aa9.js": "1374ff2a031fb4cf5e24f918325468ca778e9c0c",
-    "/styles.b8a29f5edb6c6202.css": "2ec0b032c94facd80e4f7129a46b120bec14ea3a",
-    "/tom.7af4480fd934d802.gif": "f665731261ea42dad41e2c54f59e3eb0a185f766",
-    "/white.86dbd8e0a450eaf7.gif": "8c653eef2ea88aceb9085ecab6636c1c604b079c"
+    "/runtime.d2ea2dd563c57ff6.js": "121d048895579bfdf79c8ec5f1f30c6013ac1e3d",
+    "/styles.fc403d398bf49662.css": "845ce1b7fbe1c24b18b5582a3bdba0835b5eef32"
   },
   "navigationUrls": [
     {

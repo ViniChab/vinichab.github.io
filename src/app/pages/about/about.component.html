@@ -1,0 +1,55 @@
+<section class="glass-section">
+  <h2 class="section-title">{{ i18n.t().aboutTitle }}</h2>
+
+  <div class="about-card">
+    <div class="avatar-frame">
+      <img
+        class="avatar"
+        [src]="avatarSrc()"
+        [alt]="i18n.t().avatarAlt"
+        (error)="onAvatarError()"
+      />
+    </div>
+
+    <div class="bio">
+      <h3 class="bio-name">Vinícius Chab</h3>
+      <p class="bio-role">{{ i18n.t().aboutRole }}</p>
+
+      <p>{{ i18n.t().aboutBio1 }}</p>
+      <p>{{ i18n.t().aboutBio2 }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="glass-section oot-section">
+  <div class="oot-header">
+    <div>
+      <h2 class="section-title">{{ i18n.t().ootTitle }}</h2>
+      <p class="oot-note">{{ i18n.t().ootNote }}</p>
+    </div>
+
+    @if (emulatorActive()) {
+      <button type="button" class="aero-btn" (click)="toggleEmulator()">
+        {{ i18n.t().ootClose }}
+      </button>
+    }
+  </div>
+
+  @if (emulatorActive()) {
+    <div class="emulator-frame">
+      <iframe
+        src="assets/emulator/oot.html"
+        title="The Legend of Zelda: Ocarina of Time"
+        allow="autoplay; fullscreen; gamepad"
+        allowfullscreen
+      ></iframe>
+    </div>
+  } @else {
+    <div class="emulator-launcher">
+      <button type="button" class="aero-btn play-btn" (click)="toggleEmulator()">
+        {{ i18n.t().ootPlay }}
+      </button>
+      <p class="oot-controls">{{ i18n.t().ootControls }}</p>
+    </div>
+  }
+</section>

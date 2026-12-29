@@ -1,0 +1,91 @@
+:host {
+  display: block;
+}
+
+.glass-section {
+  padding: 1.25rem 1.35rem;
+  border-radius: 12px;
+  background: rgba(16, 6, 32, 0.52);
+  border: 1px solid rgba(226, 168, 255, 0.18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.section-title {
+  margin: 0 0 0.25rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #f0c4ff;
+}
+
+.section-subtitle {
+  margin: 0 0 1rem;
+  font-size: 0.9rem;
+  color: rgba(244, 222, 255, 0.74);
+}
+
+.videos-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.playlist-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.aero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 40px;
+  padding: 0.5rem 1.15rem;
+  border-radius: 999px;
+  border: 1px solid rgba(236, 182, 255, 0.4);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 236, 255, 0.22) 0%,
+    rgba(232, 148, 255, 0.14) 49%,
+    rgba(148, 54, 196, 0.3) 50%,
+    rgba(224, 102, 218, 0.24) 100%
+  );
+  color: #fdf4ff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 2px 10px rgba(10, 3, 22, 0.34);
+  transition: filter 0.15s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    border-color: rgba(248, 198, 255, 0.85);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.52),
+      0 0 16px rgba(236, 128, 255, 0.45);
+  }
+}
+
+.youtube-embed {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid rgba(226, 168, 255, 0.24);
+
+  ::ng-deep iframe,
+  iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .glass-section {
+    padding: 1rem;
+  }
+}

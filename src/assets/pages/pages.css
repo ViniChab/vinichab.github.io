@@ -1,12 +1,56 @@
+* {
+  box-sizing: border-box;
+  color: #f4e8ff;
+  font-family: "Segoe UI", "Open Sans", system-ui, -apple-system, sans-serif;
+}
+
 html {
   overflow: hidden;
+  color-scheme: dark;
+  background: transparent;
 }
 
 body {
   margin: 0;
+  background: transparent;
+  line-height: 1.65;
+  font-size: 1rem;
+  word-break: break-word;
 }
 
-* {
-  color: #d4ebff;
-  font-family: "Open Sans", sans-serif;
+h1, h2, h3 {
+  margin-top: 0;
+  color: #f0c4ff;
+  line-height: 1.25;
+}
+
+img {
+  max-width: 100% !important;
+  height: auto;
+  border-radius: 8px;
+  cursor: zoom-in;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+img:hover {
+  filter: brightness(1.06);
+}
+
+.post-date {
+  margin-top: 2rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(226, 168, 255, 0.2);
+  font-size: 0.875rem;
+  color: rgba(240, 196, 255, 0.72);
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 0.95rem;
+  }
+
+  img {
+    min-width: 0 !important;
+  }
 }

@@ -1,0 +1,39 @@
+@if (loadUrl()) {
+  <div class="post-toolbar">
+    <a class="aero-btn go-back" routerLink="/blog">{{ i18n.t().back }}</a>
+  </div>
+
+  <div class="post-frame">
+    @if (i18n.t().blogLangNote) {
+      <p class="post-lang-note">{{ i18n.t().blogLangNote }}</p>
+    }
+    <iframe
+      #pageIframe
+      class="loaded-page"
+      [src]="loadUrl()"
+      (load)="onIframeLoad()"
+    ></iframe>
+  </div>
+
+  <div class="post-toolbar">
+    <a class="aero-btn go-back" routerLink="/blog">{{ i18n.t().back }}</a>
+  </div>
+} @else {
+  <section class="glass-section">
+    <h2 class="section-title">{{ i18n.t().blogTitle }}</h2>
+    <div class="category-list">
+      <ul>
+        @for (page of pages(); track i; let i = $index) {
+          <li>
+            <a class="page-row" [routerLink]="['/blog', i]">
+              <span class="page-title">{{
+                i18n.lang() === 'en' && page.titleEn ? page.titleEn : page.title
+              }}</span>
+              <span class="page-arrow" aria-hidden="true">›</span>
+            </a>
+          </li>
+        }
+      </ul>
+    </div>
+  </section>
+}
